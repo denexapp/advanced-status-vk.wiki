@@ -8,3 +8,4 @@ https://cloud.google.com/datastore/pricing
 
 ### Heroku
 Free, 1 web, 1 worker
+https://www.heroku.com/pricing
