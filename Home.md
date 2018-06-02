@@ -10,13 +10,16 @@ https://www.heroku.com/pricing
 
 ## Database architecture
 ### Description
+```
 - kind_of_entity
   property: 'value'
  !indexed_property: value
   property_with_unknown_yet_value: type, description
   - kind of successor entity
     - [kind of multiple successor entities]
+```
 ### Scheme
+```
 - Users
   key: 'users'
   - [user]
@@ -25,3 +28,4 @@ https://www.heroku.com/pricing
       vk_token: str
       last_fm_id: str
       last_fm_token: str
+```
