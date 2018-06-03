@@ -40,3 +40,4 @@ aiohttp
   aiodns  
 aiogcd  
 asyncinit  
+dialogflow  
