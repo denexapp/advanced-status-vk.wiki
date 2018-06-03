@@ -33,11 +33,12 @@ https://www.heroku.com/pricing
       last_fm_id: str
       last_fm_token: str
 ```
-## Used packages
-aiohttp  
-  yarl  
-  cchardet  
-  aiodns  
-aiogcd  
-asyncinit  
-dialogflow  
+## Used packages  
+dialogflow
+google-auth
+asyncinit
+aiogcd
+yarl
+aiohttp
+cchardet
+aiodns
